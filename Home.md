@@ -1,6 +1,6 @@
 Welcome to the yang-push wiki!
 
-* [Sub-team Members](../Members)
+* [Contributors](../Contributors)
 * [Terminology](../Terminology)
 * [Requirements](../Requirements)
 * [Use Cases](../UseCases)
