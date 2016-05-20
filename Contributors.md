@@ -5,6 +5,7 @@
 * Yan Gang – Huawei
 * Peipei Guo – Huawei
 * Susan Hares  – Huawei 
+* Tim Jenkins – Cisco 
 * Balazs Lengyel - Ericsson
 * Einar Nilsen-Nygaard – Cisco 
 * Alberto Gonzalez Prieto – Cisco 
