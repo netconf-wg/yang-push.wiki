@@ -1,5 +1,6 @@
 | Term | Definition  |
 |---|---| 
+|Configured Subscription|A static Subscription which persists across reboots.|
 | Data Node | An instance of management information in a datastore.|
 |Data Node Filter|A Filter which removes Update Records from an Update Notification as per policy within the Subscription.   |
 |Data Node Security Filter|A Filter which removes Update Records from an Update Notification as per the permissions of the Receiver.   |
@@ -13,7 +14,6 @@
 |Notification|The communication of an occurrence, perhaps triggered by the occurrence of an Event.|
 |Publisher|An entity responsible for streaming Event Notifications per the terms of a Subscription. |
 |Receiver|A target to which a Publisher pushes Event Notifications. For Dynamic Subscriptions, the Receiver and Subscriber will often be the same entity.  |
-|Static Subscription|A Subscription installed via a configuration interface.|
 |Subscriber|An entity able to request and negotiate a contract for the receipt of Event Notifications from a Publisher |
 |Subscription|A contract between a Subscriber and a Publisher stipulating which information the Receiver wishes to have pushed from the Publisher without the need for further solicitation.|
 |Subscription Policy|A policy that specifies under what circumstances to create an Event Notification.|
