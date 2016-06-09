@@ -2,6 +2,7 @@
 
 | Meeting Date | Minutes |
 |---|---|
+| 9-Jun-2016 | [Click for Notes & Recording](../wiki/Minutes-2016-06-09) |
 | 2-Jun-2016 | [Click for Notes & Recording](../wiki/Minutes-2016-06-02) |
 | 26-May-2016 | [Click for Notes, PPT, & Recording](../wiki/Minutes-2016-05-26) |
 | 17-May-2016 | [Click for Notes, PPT, & Recording](../wiki/Minutes-2016-05-17) |
