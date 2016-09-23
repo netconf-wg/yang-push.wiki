@@ -9,6 +9,7 @@
 * Balazs Lengyel - Ericsson
 * Einar Nilsen-Nygaard – Cisco 
 * Alberto Gonzalez Prieto – Cisco 
+* Michael Scharf - Nokia
 * Hector Trevino – Cisco 
 * Ambika Prasad Tripathy – Cisco 
 * Eric Voit – Cisco 
