@@ -1,5 +1,6 @@
 | Meeting Date | Minutes |
 |---|---|
+| 5-Oct-2016 | [Click for Notes & Recording](../wiki/Minutes-2016-10-05) |
 | 28-Sep-2016 | [Click for Notes & Recording](../wiki/Minutes-2016-09-28) |
 | 14-Sep-2016 | [Click for Notes & Recording](../wiki/Minutes-2016-09-14) |
 | 7-Sep-2016 | [Click for Notes & Recording](../wiki/Minutes-2016-09-07) |
