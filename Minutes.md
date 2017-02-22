@@ -1,5 +1,8 @@
+...Bi-weekly Meetings are now concluded...
+
 | Meeting Date | Minutes |
 |---|---|
+| 22-Feb-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-02-22) |
 | 8-Feb-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-02-08) |
 | 25-Jan-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-01-25) |
 | 11-Jan-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-01-11) |
