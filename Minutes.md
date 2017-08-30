@@ -1,9 +1,9 @@
-| Dezign Team 2 |
+### Dezign Team 2 
 | Meeting Date | Minutes |
 |---|---|
 | 30-Aug-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-08-30) |
 
-| Dezign Team 1|
+### Dezign Team 1 
 | Meeting Date | Minutes |
 |---|---|
 | 22-Feb-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-02-22) |
