@@ -1,4 +1,4 @@
-Yang notifications & headers + bundled messages
+draft-ietf-netconf-yang-notification-messages
 
 This document defines a new notification message format, using yang-data.  Included are:
 
