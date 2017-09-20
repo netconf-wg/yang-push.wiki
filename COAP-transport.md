@@ -1,0 +1,22 @@
+# Problem statement for COAP transport
+COAP (RFC 7252) is a popular transport in IoT area. It’s UDP based so as to fit the IoT requirements. Interactions are very like HTTP, e.g., Get, put, post, delete, using request/response mechanism. It also provides options for extension.
+
+There are several extensions on COAP:
+* RFC 7641
+  * Extends options for block message fragmentation
+* draft-ietf-core-coap-pubsub-02
+  * Proposes a broker role and new APIs, for topic registration, message distribution. So that nodes from different domains can communicate.
+* draft-ietf-core-yang-cbor-05
+  * Mapping YANG schema to cbor encoding
+  * Encoding XPATH 
+* draft-ietf-core-comi-01
+  * Similar to RESTCONF
+  * use COAP to access datastore and data node resources specified in YANG
+
+However, no YANG Push capabilities mentioned, i.e., steam both event and yang datastore with conditions. It’s reasonable to address COAP transport for streaming notifications. The solution may include the following items:
+* Describe interactions when subscription is COMI and notification is COAP
+  * Set COAP observer mode
+  * Set COAP URI, token
+  * Message interactions
+  * Consider both dynamic and configured subscriptions. How COAP as a transport can fit the two modes?
+* Give examples on interactions encoded by COAP/CBOR. 
