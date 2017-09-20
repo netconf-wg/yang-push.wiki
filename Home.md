@@ -1,6 +1,7 @@
 Welcome to the yang-push wiki!
 
 Scopes for Design Team 2
+
 | Scope owner | Topic |
 |---|---|
 | Eric | [Yang notifications - headers](../wiki/Yang-notifications-headers) |
