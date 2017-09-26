@@ -16,18 +16,30 @@ f) Define a network control action class as a sub-class of SUPAPolicyAction from
 
 g) Describe the information flow between the instances of event, condition, and action defined in b), d), and f).
 
-h)	Augment SUPAPolicyClause from the SUPA data model to evaluate the datastore states, including the network control event states, operational states, and outputs of RPCs.
-i)	Augment SUPAPolicyAction from the SUPA data model to have the capabilities to perform the following actions, to compliment the YANG notifications:
-1.	Immediate network re-configuration
-2.	Scheduling one time or periodic such reconfigurations in the future
-3.	Calling an RPC defined by one of the YANG models supported by the network
-4.	Dynamic linking/unlinking parent and child data stores supported by the network
-j)	Identify the notifications, RPCs, and configured subscription provisioning invokable from SUPA.
-k)	Describe the binding of the high level SUPA definition to the YANG RPCs and Notifications which comprise our set of external actions. This includes: 
-1.	Automated provisioning toolkit for subscriptions, event streams, and driving one way notifications.
-2.	Need to define the universe of actions to bind to existing work: 
-i.	One time push of push-update,
-ii.	Set up of a subscription,
-iii.	Issue another existing notification
+h) Augment SUPAPolicyClause from the SUPA data model to evaluate the datastore states, including the network control event states, operational states, and outputs of RPCs.
+
+i) Augment SUPAPolicyAction from the SUPA data model to have the capabilities to perform the following actions, to compliment the YANG notifications:
+
+1. Immediate network re-configuration
+
+2. Scheduling one time or periodic such reconfigurations in the future
+
+3. Calling an RPC defined by one of the YANG models supported by the network
+
+4. Dynamic linking/unlinking parent and child data stores supported by the network
+
+j) Identify the notifications, RPCs, and configured subscription provisioning invokable from SUPA.
+
+k) Describe the binding of the high level SUPA definition to the YANG RPCs and Notifications which comprise our set of external actions. This includes: 
+
+1. Automated provisioning toolkit for subscriptions, event streams, and driving one way notifications.
+
+2. Need to define the universe of actions to bind to existing work: 
+
+I. One time push of push-update,
+
+II. Set up of a subscription,
+
+III.	Issue another existing notification
 
 
