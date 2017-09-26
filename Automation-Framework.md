@@ -36,10 +36,10 @@ k) Describe the binding of the high level SUPA definition to the YANG RPCs and N
 
 2. Need to define the universe of actions to bind to existing work: 
 
-I. One time push of push-update,
+   I. One time push of push-update,
 
-II. Set up of a subscription,
+   II. Set up of a subscription,
 
-III.	Issue another existing notification
+   III.	Issue another existing notification
 
 
