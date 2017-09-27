@@ -1,6 +1,7 @@
 ### Dezign Team 2 
 | Meeting Date | Minutes |
 |---|---|
+| 27-Sep-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-09-27) |
 | 20-Sep-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-09-20) |
 | 13-Sep-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-09-13) |
 | 6-Sep-2017 | [Click for Notes & Recording](../wiki/Minutes-2017-09-06) |
