@@ -9,7 +9,7 @@ Scopes for Design Team 2
 | Tianran | [Multiple stream originators](../wiki/Multiple-stream-originators) |
 | Alex | [Stateful Smart Filters](../wiki/Stateful-Smart-Filters) |
 | Igor | [Automation Framework](../wiki/Automation-Framework) |
-| Henk | [COAP transport](../wiki/COAP-transport) |
+| Henk | [COAP transfer](../wiki/COAP-transfer) |
 
 * [Existing Code](../wiki/Code)
 * [Meeting Minutes](../wiki/Minutes)
