@@ -1,5 +1,5 @@
-# Problem statement for COAP transport
-COAP (RFC 7252) is a popular transport in IoT area. It’s UDP based so as to fit the IoT requirements. Interactions are very like HTTP, e.g., Get, put, post, delete, using request/response mechanism. It also provides options for extension.
+# Problem statement for COAP transfer
+COAP (RFC 7252) is a popular transfer protocol in the IoT area. It’s UDP based so as to fit the IoT requirements. Interactions are very like HTTP, e.g., Get, put, post, delete, using request/response mechanism. It also provides options for extension.
 
 There are several extensions on COAP:
 * RFC 7641
@@ -13,7 +13,7 @@ There are several extensions on COAP:
   * Similar to RESTCONF
   * use COAP to access datastore and data node resources specified in YANG
 
-However, no YANG Push capabilities mentioned, i.e., steam both event and yang datastore with conditions. It’s reasonable to address COAP transport for streaming notifications. 
+However, no YANG Push capabilities mentioned, i.e., stream both event and yang datastore with conditions. It’s reasonable to address COAP transfer for streaming notifications.
 
 At least two options to start building the solution seem to be viable:
 
