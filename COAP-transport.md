@@ -13,7 +13,22 @@ There are several extensions on COAP:
   * Similar to RESTCONF
   * use COAP to access datastore and data node resources specified in YANG
 
-However, no YANG Push capabilities mentioned, i.e., steam both event and yang datastore with conditions. It’s reasonable to address COAP transport for streaming notifications. The solution may include the following items:
+However, no YANG Push capabilities mentioned, i.e., steam both event and yang datastore with conditions. It’s reasonable to address COAP transport for streaming notifications. 
+
+At least two options to start building the solution seem to be viable:
+
+* Two Interactions
+  * a post of a filter expression to a collection ressource, which returns an URI that will be the URI to do a get with observe option on
+  * a get get with observe option on that new ressource
+
+* One Interaction
+  * a fetch with a body content that is the expression filter on a specfifc ressource
+
+Some exploration has to go into the pros and cons of both approaches. It is already clear that the use of UDP based CoAP is targeted at 1000Hz and below, higher than that the use of TCP is recommended if you require strict ordering of messages.
+
+Detection of loss and resend capabilities are covered in the main CoAP RFC.
+
+In general, the solution could include the following items:
 * Describe interactions when subscription is COMI and notification is COAP
   * Set COAP observer mode
   * Set COAP URI, token
