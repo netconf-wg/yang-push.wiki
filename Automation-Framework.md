@@ -42,4 +42,17 @@ k) Describe the binding of the high level SUPA definition to the YANG RPCs and N
 
    III.	Issue another existing notification
 
+Network Working Group                                         I. Bryskin
+Internet-Draft                                       Huawei Technologies
+Intended status: Informational                                    X. Liu
+Expires: April 4, 2018                                             Jabil
+                                                                 E. Voit
+                                                           Cisco Systems
+                                                                A. Clemm
+                                                                  Huawei
+                                                             H. Birkholz
+                                                          Fraunhofer SIT
+                                                                 T. Zhou
+                                                                  Huawei
+                                                         October 1, 2017
 
