@@ -48,19 +48,21 @@ k) Describe the binding of the high level SUPA definition to the YANG RPCs and N
 
 {{{
 
+
+
+
+
 Network Working Group                                         I. Bryskin
 Internet-Draft                                       Huawei Technologies
 Intended status: Informational                                    X. Liu
-Expires: April 4, 2018                                             Jabil
-                                                                 E. Voit
-                                                           Cisco Systems
+Expires: April 19, 2018                                            Jabil
                                                                 A. Clemm
                                                                   Huawei
                                                              H. Birkholz
                                                           Fraunhofer SIT
                                                                  T. Zhou
                                                                   Huawei
-                                                         October 1, 2017
+                                                        October 16, 2017
 
 
 YANG PUSH Based Generalized Network Control Automation Problem Statement
@@ -86,7 +88,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on April 4, 2018.
+   This Internet-Draft will expire on April 19, 2018.
 
 Copyright Notice
 
@@ -96,16 +98,16 @@ Copyright Notice
    This document is subject to BCP 78 and the IETF Trust's Legal
    Provisions Relating to IETF Documents
    (http://trustee.ietf.org/license-info) in effect on the date of
+   publication of this document.  Please review these documents
+   carefully, as they describe your rights and restrictions with respect
 
 
 
-Bryskin, et al.           Expires April 4, 2018                 [Page 1]
+Bryskin, et al.          Expires April 19, 2018                 [Page 1]
 
 Internet-Draft         Network Control Automation           October 2017
 
 
-   publication of this document.  Please review these documents
-   carefully, as they describe your rights and restrictions with respect
    to this document.  Code Components extracted from this document must
    include Simplified BSD License text as described in Section 4.e of
    the Trust Legal Provisions and are provided without warranty as
@@ -119,7 +121,7 @@ Table of Contents
    4.  Security Considerations . . . . . . . . . . . . . . . . . . .   4
    5.  Acknowledgements  . . . . . . . . . . . . . . . . . . . . . .   4
    6.  References  . . . . . . . . . . . . . . . . . . . . . . . . .   4
-     6.1.  Normative References  . . . . . . . . . . . . . . . . . .   5
+     6.1.  Normative References  . . . . . . . . . . . . . . . . . .   4
      6.2.  Informative References  . . . . . . . . . . . . . . . . .   5
    Authors' Addresses  . . . . . . . . . . . . . . . . . . . . . . .   5
 
@@ -151,18 +153,17 @@ Table of Contents
    the streams and filters to further fine-tune the streams according to
    the client's needs.
 
+   It could be observed that the notify part of the target-trigger-
+   notify construct stands for "send me notification', which is one of,
+   generally speaking, many actions the client might want the network to
 
 
 
-
-Bryskin, et al.           Expires April 4, 2018                 [Page 2]
+Bryskin, et al.          Expires April 19, 2018                 [Page 2]
 
 Internet-Draft         Network Control Automation           October 2017
 
 
-   It could be observed that the notify part of the target-trigger-
-   notify construct stands for "send me notification', which is one of,
-   generally speaking, many actions the client might want the network to
    perform, provided that the target-trigger condition holds.  For
    example, instead of sending a notification with some pre-denied
    content, the client might want the network to perform:
@@ -208,17 +209,17 @@ Internet-Draft         Network Control Automation           October 2017
       be carried out by the network when the associated event is
       detected and the associated condition is met.
 
+   The client will be able to describe the desired network behavior by
+   configuring with the network event-condition-action triplets as rules
+   prior to any services provided by the network to the client.  Such an
 
 
 
-Bryskin, et al.           Expires April 4, 2018                 [Page 3]
+Bryskin, et al.          Expires April 19, 2018                 [Page 3]
 
 Internet-Draft         Network Control Automation           October 2017
 
 
-   The client will be able to describe the desired network behavior by
-   configuring with the network event-condition-action triplets as rules
-   prior to any services provided by the network to the client.  Such an
    approach will take the client out of the network control loop, thus,
    changing the client's role from being network's "micro-manager" to
    being network's "police officer", which interferes into network
@@ -261,30 +262,31 @@ Internet-Draft         Network Control Automation           October 2017
 
 6.  References
 
+6.1.  Normative References
 
 
 
 
 
 
-Bryskin, et al.           Expires April 4, 2018                 [Page 4]
+
+
+Bryskin, et al.          Expires April 19, 2018                 [Page 4]
 
 Internet-Draft         Network Control Automation           October 2017
 
 
-6.1.  Normative References
-
    [I-D.ietf-netconf-subscribed-notifications]
               Voit, E., Clemm, A., Prieto, A., Nilsen-Nygaard, E., and
               A. Tripathy, "Custom Subscription to Event Notifications",
-              draft-ietf-netconf-subscribed-notifications-04 (work in
-              progress), September 2017.
+              draft-ietf-netconf-subscribed-notifications-05 (work in
+              progress), October 2017.
 
    [I-D.ietf-netconf-yang-push]
               Clemm, A., Voit, E., Prieto, A., Tripathy, A., Nilsen-
               Nygaard, E., Bierman, A., and B. Lengyel, "Subscribing to
               YANG datastore push updates", draft-ietf-netconf-yang-
-              push-09 (work in progress), September 2017.
+              push-10 (work in progress), October 2017.
 
    [I-D.ietf-supa-policy-based-management-framework]
               LIU, W., Xie, C., Strassner, J., Karagiannis, G., Klyus,
@@ -318,26 +320,16 @@ Authors' Addresses
    EMail: Igor.Bryskin@huawei.com
 
 
-
-
-
-
-
-Bryskin, et al.           Expires April 4, 2018                 [Page 5]
-
-Internet-Draft         Network Control Automation           October 2017
-
-
    Xufeng Liu
    Jabil
 
    EMail: Xufeng_Liu@jabil.com
 
 
-   Eric Voit
-   Cisco Systems
 
-   EMail: evoit@cisco.com
+Bryskin, et al.          Expires April 19, 2018                 [Page 5]
+
+Internet-Draft         Network Control Automation           October 2017
 
 
    Alexander Clemm
@@ -379,6 +371,19 @@ Internet-Draft         Network Control Automation           October 2017
 
 
 
-Bryskin, et al.           Expires April 4, 2018                 [Page 6]
+
+
+
+
+
+
+
+
+
+
+
+
+Bryskin, et al.          Expires April 19, 2018                 [Page 6]
+
 }}}
 
