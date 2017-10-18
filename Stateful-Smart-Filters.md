@@ -7,3 +7,5 @@ Smart Filters for Push Updates will provide for the following features:
 * Support for selected stateful filters, e.g.:  
   * A generalized "threshold crossing alert" filters, or filters that provide an update only when an object's value passes a filter for the first time, and not again until the object's value passes a counter filter
   * A "recent high water mark" filter sends an update to an object only if its new value is greater than the last value that had been previously reported.
+
+The draft problem statement can be found here: [https://github.com/netconf-wg/yang-push/blob/master/draft-clemm-netconf-push-smart-filters-ps.txt](draft-clemm-netconf-push-smart-filters-ps.txt)
